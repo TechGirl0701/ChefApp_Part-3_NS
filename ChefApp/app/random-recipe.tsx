@@ -70,7 +70,7 @@ export default function RandomRecipeScreen() {
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: "#FFF", padding: 20, alignItems: "center" },
   title: { fontSize: 26, fontWeight: "700", color: "#F4A6C1", marginTop: 10, textAlign: "center" },
-  subtitle: { fontSize: 16, color: "#555", marginBottom: 20 },
+  subtitle: { fontSize: 16, color: "#556", marginBottom: 20 },
   image: { width: 250, height: 250, borderRadius: 12, marginBottom: 20 },
   button: {
     backgroundColor: "#F4A6C1",
